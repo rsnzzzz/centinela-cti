@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Secretos: las claves de API nunca se suben
+.env
+*.env
+.streamlit/secrets.toml
+config_local.py
+
+# Resultados locales
+informe*.html
+informe*.md
+caso_*.json

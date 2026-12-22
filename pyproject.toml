@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "centinela-cti"
+version = "1.0.0"
+description = "Suite de herramientas para analistas de ciberinteligencia (CTI) y SOC con interfaz web"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Miguel José Reyes Sánchez" }]
+requires-python = ">=3.10"
+keywords = ["cti", "soc", "threat-intelligence", "ioc", "phishing", "mitre-attack", "dfir", "streamlit"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Security",
+  "Natural Language :: Spanish",
+]
+dependencies = ["requests>=2.31"]
+
+[project.optional-dependencies]
+ui = ["streamlit>=1.44", "plotly>=5.20", "pandas>=2.0"]
+malware = ["pefile>=2023.2.7", "yara-python>=4.5"]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+centinela = "centinela.cli:main"
+
+[project.urls]
+Repository = "https://github.com/rsnzzzz/centinela-cti"
+
+[tool.setuptools.packages.find]
+include = ["centinela*"]
+
+[tool.ruff]
+line-length = 140
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501", "E741", "B905", "UP031"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

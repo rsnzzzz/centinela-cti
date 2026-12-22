@@ -1,0 +1,10 @@
+From: "Equipo GitHub" <noreply@github.com>
+To: miguel@empresa.com.co
+Subject: [GitHub] Tu repositorio tiene una nueva estrella
+Authentication-Results: mx.empresa.com.co; spf=pass smtp.mailfrom=github.com;
+ dkim=pass header.d=github.com; dmarc=pass header.from=github.com
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Hola, alguien marcó con estrella tu repositorio. https://github.com/rsnzzzz

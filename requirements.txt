@@ -1,0 +1,5 @@
+requests>=2.31
+streamlit>=1.44
+plotly>=5.20
+pandas>=2.0
+pefile>=2023.2.7

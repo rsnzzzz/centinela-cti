@@ -1,0 +1,11 @@
+Boletín CTI – Campaña de phishing contra entidades financieras en Colombia (dic-2026)
+
+Los operadores registraron los dominios login-bancolombia[.]xyz, bancolombia-seguridad[.]top y davivienda-pagos[.]online.
+Los correos llegan desde 194.26.29[.]113 y redirigen a hxxp://194.26.29[.]113/bancolombia/login.php.
+El adjunto Factura_Diciembre.pdf.html (SHA256 3f786850e387550fdab836ed7e6dc881de23001b0b77b9cd3a7b0a6a8d9b8a6e)
+descarga un loader que contacta al C2 91.92.248[.]10 sobre HTTP (puerto 8080) y a hxxps://cdn-update[.]top/gate.php.
+MD5 del loader: 9e107d9d372bb6826bd81d3542a419d6. Contacto del actor: operador.co[@]proton[.]me.
+Se observó explotación de CVE-2023-4966 y CVE-2021-44228 en infraestructura expuesta.
+Técnicas: T1566.001, T1566.002, T1204.002, T1059.001, T1105, T1071.001.
+Pago de rescate solicitado a bc1qar0srrr7xfkvy5l643lydnw9re59gtzzwf5mdq.
+Infraestructura interna afectada: 10.10.5.77 (no bloquear: red interna).
